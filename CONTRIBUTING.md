@@ -4,11 +4,11 @@ Thank you for your interest in contributing! This project follows an open, trans
 
 ## Getting Started
 
-1. **Fork the repository** at https://github.com/addefakam/smrtfarm
+1. **Fork the repository** at https://github.com/tagel123/PrecisionFarmingEcosystem
 2. **Clone your fork** locally:
    ```bash
-   git clone https://github.com/<your-username>/smrtfarm.git
-   cd smrtfarm
+   git clone https://github.com/<your-username>/PrecisionFarmingEcosystem.git
+   cd PrecisionFarmingEcosystem
    ```
 3. **Install dependencies**:
    ```bash
